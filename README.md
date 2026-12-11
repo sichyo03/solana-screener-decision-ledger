@@ -183,7 +183,7 @@ project** — they are not CoinGecko fields. Data by CoinGecko.
 | `GET /onchain/networks/solana/tokens/{mint}/top_holders` | Holder concentration (LP-labelled holders excluded from V4/V5) |
 | `GET /onchain/networks/solana/tokens/{mint}/top_traders` | Wallet PnL: realized/unrealized PnL of the top traders (beta; tokens created before 1 Sep 2023 return 404 and are handled gracefully) |
 | `GET /onchain/networks/solana/pools/{pool}/ohlcv/hour?aggregate=1&limit=24` | 24h hourly closes → max drawdown; `limit=48` for the re-price drawdown since entry |
-| `GET /onchain/simple/token_price/solana?contract_addresses=…` | Batch latest prices for `reprice` (one call per 30 mints) |
+| `GET /onchain/simple/networks/solana/token_price/{mints}` | Batch latest prices for `reprice` (one call per 30 mints, comma-separated) |
 
 Quota-aware: holder/PnL data is cached for 10 minutes (`data/cache.json`);
 price and crowding are refreshed live. A 12-token screen uses roughly
@@ -218,10 +218,19 @@ decisions.csv       Full ledger export (raw fields + outcomes)
 data/ledger.json    Append-only ledger (only the outcome block is ever updated)
 data/screen-runs/   Raw per-run snapshots
 screenshots/        PNGs rendered from a real run
+TRACE.md            End-to-end traces: one Buy, one Watch, one Avoid (real ledger data)
+video-script-v2.md  Demo-video script (ledger-first, ~2:25)
 ```
 
 ## Limitations (honest)
 
+- **Young ledger, small sample.** At the time of writing the ledger holds
+  24 decisions over 2 days. That is an anecdote, not evidence of a
+  strategy — and both day-1 Buys are currently losing (TWO −29.5%,
+  CLAUDIA −7.35%). The claim of this project is **auditability, not
+  profitability**: every decision is timestamped, re-priced, and kept
+  visible whether it won or lost. Worked end-to-end traces for one Buy,
+  one Watch and one Avoid: `TRACE.md`.
 - The Megafilter universe is the **current** top pools by volume — a
   backtest over this universe would suffer survivorship bias, so this tool
   deliberately does **not** backtest. Decisions are forward-only.

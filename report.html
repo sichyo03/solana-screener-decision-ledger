@@ -317,7 +317,21 @@ code{background:#f3f4f6;padding:1px 5px;border-radius:4px}
 <li><b>Drawdown-adjusted paper sizing.</b> Base paper notional $100: full size if 24h max drawdown &lt; 10%, half &lt; 25%, quarter &lt; 40%, no Buy above 40%. Size is capped at 1% of pool reserve so the suggested trade stays economically sensible.</li>
 <li><b>Outcome ledger.</b> <code>node screener.mjs reprice</code> refreshes every open decision with the latest price, change since entry and max drawdown since entry. Decisions are append-only; only the outcome block is updated. Nothing is cherry-picked afterwards.</li>
 </ol>
-<p>Full formulas, thresholds and endpoint list: <code>README.md</code>. Raw records: <code>data/ledger.json</code>. CSV export: <code>decisions.csv</code>. This tool is research tooling, not financial advice.</p>
+<h2>How CoinGecko API is used</h2>
+<div class="note">
+<p>Every input below comes from the CoinGecko Onchain API (Pro key via <code>x-cg-pro-api-key</code>, or the connector bridge when no key is set). Each decision in <code>data/ledger.json</code> records the exact endpoint and fetch time under <code>sources</code>.</p>
+<table><thead><tr><th>CoinGecko endpoint</th><th>What it powers</th><th>Decision step</th></tr></thead><tbody>
+<tr><td><code>/onchain/pools/megafilter?networks=solana…</code></td><td>Pool discovery: reserve ≥ $5k, volume 24h ≥ $500, good GT score</td><td>Screen universe</td></tr>
+<tr><td><code>/onchain/networks/solana/tokens/{mint}</code></td><td>Token record: price, reserve, volume, pool age</td><td>Liquidity + Momentum inputs; V6 reserve check</td></tr>
+<tr><td><code>/onchain/networks/solana/tokens/{mint}/info</code></td><td>Security info: honeypot flag, mint/freeze authority, GT score</td><td>Hard vetoes V1–V3, V7</td></tr>
+<tr><td><code>/onchain/networks/solana/tokens/{mint}/top_holders</code></td><td>Holder concentration: non-LP top-10 %, largest holder %</td><td>Hard vetoes V4–V5; Holder score</td></tr>
+<tr><td><code>/onchain/networks/solana/tokens/{mint}/top_traders</code></td><td>Unique buyers last hour / last 15 min, buys vs sells</td><td>HotCrowd gate + Demand score</td></tr>
+<tr><td><code>/onchain/networks/solana/pools/{pool}/ohlcv/hour</code></td><td>24 hourly closes: 24h change, max drawdown</td><td>Momentum score + paper sizing; V8 history check</td></tr>
+<tr><td><code>/onchain/simple/networks/solana/token_price/{mints}</code></td><td>Batch latest price for all open decisions</td><td>Reprice (outcome ledger)</td></tr>
+</tbody></table>
+<p><b>Limits, stated plainly:</b> this is a young forward ledger — 24 decisions over 2 days at the time of writing — not a backtest and not a profitability claim. The claim is auditability: every decision is timestamped, re-priced, and kept visible whether it won or lost. Worked end-to-end traces for one Buy, one Watch and one Avoid: <code>TRACE.md</code>.</p>
+<p>Full formulas and thresholds: <code>README.md</code>. Raw records: <code>data/ledger.json</code>. CSV export: <code>decisions.csv</code>. This tool is research tooling, not financial advice.</p>
 </div>
-<p class="dim">Generated 2026-12-11T01:58:20.224Z · Data by CoinGecko · Paper decisions only.</p>
+</div>
+<p class="dim">Generated 2026-12-11T06:18:26.478Z · Data by CoinGecko · Paper decisions only.</p>
 </body></html>
