@@ -1,0 +1,1271 @@
+{
+  "startedAt": "2026-12-12T02:05:15.378Z",
+  "access": "bridge (Muse connector key)",
+  "decisions": [
+    {
+      "id": "dec-NV2RYH95-1797041120306-0",
+      "decided_at_utc": "2026-12-12T02:05:20.306Z",
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "name": "パンチ",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "pool_name": "Punch / SOL",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 74,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 35,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 330,
+            "buyers_m15": 85,
+            "unique_traders_h1": 538,
+            "buys_h1": 617,
+            "sells_h1": 433
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 4,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": 511.47,
+            "change_h6_pct": -28.98,
+            "change_h1_pct": -2.67
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 15,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 333390.86267220636,
+            "volume_24h_usd": 20704510.410852,
+            "turnover_24h": 62.1,
+            "pool_age_hours": 7433.1
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 32510,
+            "top10_non_lp_pct": 8.9,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 330,
+        "buyersM15": 85,
+        "reason": "Demand proven: 330 unique buyers in the last hour and 85 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.002669394628,
+      "drawdown_24h_pct": 51.6,
+      "vetoes": [],
+      "reasons": [
+        "Score 74/100 clears the Buy bar, but 24h drawdown 51.6% is too deep for a paper entry.",
+        "24h max drawdown (hourly closes): 51.6%."
+      ],
+      "raw": {
+        "price_usd": 0.002669394628,
+        "fdv_usd": 2668547.8011725,
+        "market_cap_usd": 2668547.96001414,
+        "reserve_usd": 333390.86267220636,
+        "volume_24h_usd": 20704510.410852,
+        "change_h24_pct": 511.47,
+        "change_h6_pct": -28.98,
+        "change_h1_pct": -2.67,
+        "buyers_h1": 330,
+        "buyers_m15": 85,
+        "unique_traders_h1": 538,
+        "holders_count": 32510,
+        "top10_non_lp_pct": 8.8558,
+        "top1_non_lp_pct": 1.4276,
+        "gt_score": 89.0909090909091,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 7433.1,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:17.410Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:18.140Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:18.773Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:19.579Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:20.305Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-CcTAxaMx-1797041124332-1",
+      "decided_at_utc": "2026-12-12T02:05:24.332Z",
+      "mint": "CcTAxaMxRAC9h7ubdCacE3k476oJNPKRERcrJYu85zEf",
+      "symbol": "CALYPSO",
+      "name": "Claudeligula",
+      "pool": "9VDySCDNnQiHtxTMT6dSGtDajYm33VsZmoQ3V9gdAVGB",
+      "pool_name": "CALYPSO / SOL",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 74,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 22,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 20,
+            "buyers_m15": 20,
+            "unique_traders_h1": 21,
+            "buys_h1": 4724,
+            "sells_h1": 3867
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 22,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": 74.24,
+            "change_h6_pct": 74.24,
+            "change_h1_pct": 7.47
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 10,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 94900.12734490579,
+            "volume_24h_usd": 12661996.1244755,
+            "turnover_24h": 133.42,
+            "pool_age_hours": 3
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 1991,
+            "top10_non_lp_pct": 10.9,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 20,
+        "buyersM15": 20,
+        "reason": "Demand proven: 20 unique buyers in the last hour and 20 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.0001142488739,
+      "drawdown_24h_pct": 0,
+      "vetoes": [],
+      "reasons": [
+        "Insufficient price history: only 4 hourly candles (< 6 needed) — capped at Watch until more history exists.",
+        "24h max drawdown (hourly closes): 0.0%."
+      ],
+      "raw": {
+        "price_usd": 0.0001142488739,
+        "fdv_usd": 114248.873878981,
+        "market_cap_usd": null,
+        "reserve_usd": 94900.12734490579,
+        "volume_24h_usd": 12661996.1244755,
+        "change_h24_pct": 74.24,
+        "change_h6_pct": 74.24,
+        "change_h1_pct": 7.47,
+        "buyers_h1": 20,
+        "buyers_m15": 20,
+        "unique_traders_h1": 21,
+        "holders_count": 1991,
+        "top10_non_lp_pct": 10.938500000000001,
+        "top1_non_lp_pct": 7.672,
+        "gt_score": 80.25974025974025,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 3,
+        "candles_hourly": 4
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:21.101Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:21.838Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:22.437Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:23.643Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:24.332Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-FcztRZq7-1797041130040-2",
+      "decided_at_utc": "2026-12-12T02:05:30.040Z",
+      "mint": "FcztRZq7M2vjvKBBsH3odgHqmPtVwnrq6t9eq79pump",
+      "symbol": "UOF",
+      "name": "UOF",
+      "pool": "A8VhhAW1csun1CSdoeRYH8giZu8ZU8h4Swdj9cbjVGuP",
+      "pool_name": "UOF / SOL",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 69,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 12,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 11,
+            "buyers_m15": 10,
+            "unique_traders_h1": 11,
+            "buys_h1": 874,
+            "sells_h1": 59
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 17,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": 77.98,
+            "change_h6_pct": 26.6,
+            "change_h1_pct": 1.75
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 1665751.7589535972,
+            "volume_24h_usd": 3192124.44075991,
+            "turnover_24h": 1.92,
+            "pool_age_hours": 20.2
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 3028,
+            "top10_non_lp_pct": 0.5,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": false,
+        "buyersH1": 11,
+        "buyersM15": 10,
+        "reason": "Demand gate NOT met: 11 unique buyers/h and 10 in 15m (need >= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 2.7068107846,
+      "drawdown_24h_pct": 2.3,
+      "vetoes": [],
+      "reasons": [
+        "Score 69/100 is in the Watch band (45-69).",
+        "Demand gate NOT met: 11 unique buyers/h and 10 in 15m (need >= 20 each).",
+        "24h max drawdown (hourly closes): 2.3%."
+      ],
+      "raw": {
+        "price_usd": 2.7068107846,
+        "fdv_usd": 2706808975.66541,
+        "market_cap_usd": null,
+        "reserve_usd": 1665751.7589535972,
+        "volume_24h_usd": 3192124.44075991,
+        "change_h24_pct": 77.98,
+        "change_h6_pct": 26.6,
+        "change_h1_pct": 1.75,
+        "buyers_h1": 11,
+        "buyers_m15": 10,
+        "unique_traders_h1": 11,
+        "holders_count": 3028,
+        "top10_non_lp_pct": 0.49989999999999996,
+        "top1_non_lp_pct": 0.0999,
+        "gt_score": 83.37662337662339,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 20.2,
+        "candles_hourly": 21
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:25.305Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:26.051Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:27.055Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:29.347Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:30.040Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-7jHGjfwe-1797041134251-3",
+      "decided_at_utc": "2026-12-12T02:05:34.251Z",
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "symbol": "TWO",
+      "name": "TwoStrangers",
+      "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "pool_name": "TWO / SOL",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 69,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 35,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 211,
+            "buyers_m15": 79,
+            "unique_traders_h1": 397,
+            "buys_h1": 355,
+            "sells_h1": 398
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 0,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": -39.53,
+            "change_h6_pct": -0.54,
+            "change_h1_pct": -3.55
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 14,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 61051.45100990123,
+            "volume_24h_usd": 2996822.40164885,
+            "turnover_24h": 49.09,
+            "pool_age_hours": 61.9
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 7272,
+            "top10_non_lp_pct": 12.8,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 211,
+        "buyersM15": 79,
+        "reason": "Demand proven: 211 unique buyers in the last hour and 79 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.001142611609,
+      "drawdown_24h_pct": 53.94,
+      "vetoes": [],
+      "reasons": [
+        "Score 69/100 is in the Watch band (45-69).",
+        "24h max drawdown (hourly closes): 53.9%."
+      ],
+      "raw": {
+        "price_usd": 0.001142611609,
+        "fdv_usd": 1095709.24736119,
+        "market_cap_usd": 1095709.33564652,
+        "reserve_usd": 61051.45100990123,
+        "volume_24h_usd": 2996822.40164885,
+        "change_h24_pct": -39.53,
+        "change_h6_pct": -0.54,
+        "change_h1_pct": -3.55,
+        "buyers_h1": 211,
+        "buyers_m15": 79,
+        "unique_traders_h1": 397,
+        "holders_count": 7272,
+        "top10_non_lp_pct": 12.7561,
+        "top1_non_lp_pct": 2.7308,
+        "gt_score": 81.81818181818183,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 61.9,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:31.030Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:31.793Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:32.401Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:33.537Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:34.251Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-KMNo3nJs-1797041141511-4",
+      "decided_at_utc": "2026-12-12T02:05:41.511Z",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "pool": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "pool_name": "KMNO / USDC",
+      "dex": "orca",
+      "decision": "Avoid",
+      "score": null,
+      "components": [],
+      "gate": null,
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.01828770338,
+      "drawdown_24h_pct": 3.83,
+      "vetoes": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 52.4% (> 50% threshold)."
+      ],
+      "reasons": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 52.4% (> 50% threshold).",
+        "Hard risk veto fired before scoring — momentum is irrelevant when these flags are present."
+      ],
+      "raw": {
+        "price_usd": 0.01828770338,
+        "fdv_usd": 182876196.545301,
+        "market_cap_usd": 113296087.47455,
+        "reserve_usd": 1686869.5830239188,
+        "volume_24h_usd": 1808776.38913836,
+        "change_h24_pct": 0.03,
+        "change_h6_pct": -0.17,
+        "change_h1_pct": -0.21,
+        "buyers_h1": 114,
+        "buyers_m15": 62,
+        "unique_traders_h1": 147,
+        "holders_count": 55761,
+        "top10_non_lp_pct": 52.3903,
+        "top1_non_lp_pct": 19.8951,
+        "gt_score": 87.01298701298701,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 19024.8,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:35.190Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:35.977Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:36.761Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:40.540Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:41.511Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-METAewgx-1797041144955-5",
+      "decided_at_utc": "2026-12-12T02:05:44.955Z",
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "symbol": "MPLX",
+      "name": "Metaplex Token",
+      "pool": "BxRhW4q1wTRwJkJ1C4NR4yJCRL2uusoju4g1bVenspZK",
+      "pool_name": "MPLX / SOL",
+      "dex": "raydium-clmm",
+      "decision": "Avoid",
+      "score": null,
+      "components": [],
+      "gate": null,
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.04508353124,
+      "drawdown_24h_pct": 4.92,
+      "vetoes": [
+        "V2 MINT AUTHORITY LIVE: yes can still mint new supply.",
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 69.1% (> 50% threshold)."
+      ],
+      "reasons": [
+        "V2 MINT AUTHORITY LIVE: yes can still mint new supply.",
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 69.1% (> 50% threshold).",
+        "Hard risk veto fired before scoring — momentum is irrelevant when these flags are present."
+      ],
+      "raw": {
+        "price_usd": 0.04508353124,
+        "fdv_usd": 45082686.0083784,
+        "market_cap_usd": 21217116.8435621,
+        "reserve_usd": 1163122.8318674327,
+        "volume_24h_usd": 2102233.28540364,
+        "change_h24_pct": 3.29,
+        "change_h6_pct": 10.47,
+        "change_h1_pct": 1.51,
+        "buyers_h1": 78,
+        "buyers_m15": 9,
+        "unique_traders_h1": 127,
+        "holders_count": 27691,
+        "top10_non_lp_pct": 69.1225,
+        "top1_non_lp_pct": 16.0003,
+        "gt_score": 84.4155844155844,
+        "mint_authority": "yes",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 10012.7,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:42.256Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:42.982Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:43.597Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:44.955Z"
+        }
+      ],
+      "unavailable": [
+        "top traders (404 — expected for pre-Sep-2023 tokens)"
+      ],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-5z3EqYQo-1797041150693-6",
+      "decided_at_utc": "2026-12-12T02:05:50.693Z",
+      "mint": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+      "symbol": "PONKE",
+      "name": "Ponke",
+      "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+      "pool_name": "PONKE / SOL",
+      "dex": "raydium",
+      "decision": "Avoid",
+      "score": null,
+      "components": [],
+      "gate": null,
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.01742135625,
+      "drawdown_24h_pct": 12.76,
+      "vetoes": [
+        "V2 MINT AUTHORITY LIVE: yes can still mint new supply."
+      ],
+      "reasons": [
+        "V2 MINT AUTHORITY LIVE: yes can still mint new supply.",
+        "Hard risk veto fired before scoring — momentum is irrelevant when these flags are present."
+      ],
+      "raw": {
+        "price_usd": 0.01742135625,
+        "fdv_usd": 9678116.27524401,
+        "market_cap_usd": 9678116.27524401,
+        "reserve_usd": 580644.7301596188,
+        "volume_24h_usd": 1118536.51441603,
+        "change_h24_pct": 57.36,
+        "change_h6_pct": -13.65,
+        "change_h1_pct": -1.86,
+        "buyers_h1": 82,
+        "buyers_m15": 21,
+        "unique_traders_h1": 102,
+        "holders_count": 68041,
+        "top10_non_lp_pct": 46.21910000000001,
+        "top1_non_lp_pct": 19.0154,
+        "gt_score": 80.25974025974025,
+        "mint_authority": "yes",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 26013.9,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:45.898Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:46.696Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:47.289Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:49.933Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:50.693Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-4k3Dyjzv-1797041154647-7",
+      "decided_at_utc": "2026-12-12T02:05:54.647Z",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "symbol": "RAY",
+      "name": "Raydium",
+      "pool": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+      "pool_name": "RAY / SOL 0.05%",
+      "dex": "raydium-clmm",
+      "decision": "Avoid",
+      "score": null,
+      "components": [],
+      "gate": null,
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 1.1422924541,
+      "drawdown_24h_pct": 2.73,
+      "vetoes": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 82.2% (> 50% threshold).",
+        "V5 SINGLE HOLDER: largest non-LP holder owns 50.9% (> 20% threshold)."
+      ],
+      "reasons": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 82.2% (> 50% threshold).",
+        "V5 SINGLE HOLDER: largest non-LP holder owns 50.9% (> 20% threshold).",
+        "Hard risk veto fired before scoring — momentum is irrelevant when these flags are present."
+      ],
+      "raw": {
+        "price_usd": 1.1422924541,
+        "fdv_usd": 633969162.307898,
+        "market_cap_usd": 308519990.228537,
+        "reserve_usd": 6592523.447713794,
+        "volume_24h_usd": 1716154.18974932,
+        "change_h24_pct": -1.89,
+        "change_h6_pct": 1.11,
+        "change_h1_pct": -0.08,
+        "buyers_h1": 173,
+        "buyers_m15": 84,
+        "unique_traders_h1": 183,
+        "holders_count": 214351,
+        "top10_non_lp_pct": 82.16810000000002,
+        "top1_non_lp_pct": 50.9304,
+        "gt_score": 94.8051948051948,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 5402.1,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:51.630Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:52.436Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:53.071Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:05:54.647Z"
+        }
+      ],
+      "unavailable": [
+        "top traders (404 — expected for pre-Sep-2023 tokens)"
+      ],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-6p6xgHyF-1797041160330-8",
+      "decided_at_utc": "2026-12-12T02:06:00.330Z",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "pool_name": "TRUMP / USDC",
+      "dex": "meteora",
+      "decision": "Avoid",
+      "score": null,
+      "components": [],
+      "gate": null,
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.7451251096,
+      "drawdown_24h_pct": 2.29,
+      "vetoes": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 87.6% (> 50% threshold).",
+        "V5 SINGLE HOLDER: largest non-LP holder owns 67.6% (> 20% threshold)."
+      ],
+      "reasons": [
+        "V4 HOLDER CONCENTRATION: non-LP top-10 holders own 87.6% (> 50% threshold).",
+        "V5 SINGLE HOLDER: largest non-LP holder owns 67.6% (> 20% threshold).",
+        "Hard risk veto fired before scoring — momentum is irrelevant when these flags are present."
+      ],
+      "raw": {
+        "price_usd": 0.7451251096,
+        "fdv_usd": 745124128.64589,
+        "market_cap_usd": 241322205.567554,
+        "reserve_usd": 4278399.169724089,
+        "volume_24h_usd": 1395070.76629747,
+        "change_h24_pct": 0.77,
+        "change_h6_pct": -0.5,
+        "change_h1_pct": -0.25,
+        "buyers_h1": 11,
+        "buyers_m15": 6,
+        "unique_traders_h1": 26,
+        "holders_count": 694302,
+        "top10_non_lp_pct": 87.60180000000001,
+        "top1_non_lp_pct": 67.6133,
+        "gt_score": 87.01298701298701,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 16627.2,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:05:55.544Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:05:56.197Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:05:56.881Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:05:59.701Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:06:00.330Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-A5uLjxNR-1797041167183-9",
+      "decided_at_utc": "2026-12-12T02:06:07.183Z",
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "symbol": "QEPE",
+      "name": "Quantum Pepe",
+      "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "pool_name": "QEPE / WBTC",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 67,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 29,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 124,
+            "buyers_m15": 30,
+            "unique_traders_h1": 191,
+            "buys_h1": 301,
+            "sells_h1": 176
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 4,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": -24.14,
+            "change_h6_pct": -18.72,
+            "change_h1_pct": 14.77
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 14,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 27993.41248305762,
+            "volume_24h_usd": 1028040.56835638,
+            "turnover_24h": 36.72,
+            "pool_age_hours": 50.8
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 3498,
+            "top10_non_lp_pct": 18.6,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 124,
+        "buyersM15": 30,
+        "reason": "Demand proven: 124 unique buyers in the last hour and 30 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.0002344890794,
+      "drawdown_24h_pct": 40.61,
+      "vetoes": [],
+      "reasons": [
+        "Score 67/100 is in the Watch band (45-69).",
+        "24h max drawdown (hourly closes): 40.6%."
+      ],
+      "raw": {
+        "price_usd": 0.0002344890794,
+        "fdv_usd": 226527.753493611,
+        "market_cap_usd": null,
+        "reserve_usd": 27993.41248305762,
+        "volume_24h_usd": 1028040.56835638,
+        "change_h24_pct": -24.14,
+        "change_h6_pct": -18.72,
+        "change_h1_pct": 14.77,
+        "buyers_h1": 124,
+        "buyers_m15": 30,
+        "unique_traders_h1": 191,
+        "holders_count": 3498,
+        "top10_non_lp_pct": 18.6475,
+        "top1_non_lp_pct": 3.0334,
+        "gt_score": 78.7012987012987,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 50.8,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:06:01.200Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:06:01.896Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:06:02.661Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:06:06.543Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:06:07.183Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-9Pq7aLAb-1797041172878-10",
+      "decided_at_utc": "2026-12-12T02:06:12.878Z",
+      "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "symbol": "JOB",
+      "name": "DogWifJob",
+      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pool_name": "JOB / SOL",
+      "dex": "pumpswap",
+      "decision": "Watch",
+      "score": 67,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 28,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 101,
+            "buyers_m15": 60,
+            "unique_traders_h1": 120,
+            "buys_h1": 425,
+            "sells_h1": 343
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 2,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": -9.36,
+            "change_h6_pct": -3.62,
+            "change_h1_pct": 0.2
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 17,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 97908.83842391775,
+            "volume_24h_usd": 924254.238303134,
+            "turnover_24h": 9.44,
+            "pool_age_hours": 1086.9
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 2803,
+            "top10_non_lp_pct": 7,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 101,
+        "buyersM15": 60,
+        "reason": "Demand proven: 101 unique buyers in the last hour and 60 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": null,
+      "size_label": null,
+      "entry_price_usd": 0.0026238984,
+      "drawdown_24h_pct": 12.09,
+      "vetoes": [],
+      "reasons": [
+        "Score 67/100 is in the Watch band (45-69).",
+        "24h max drawdown (hourly closes): 12.1%."
+      ],
+      "raw": {
+        "price_usd": 0.0026238984,
+        "fdv_usd": 2555906.03029985,
+        "market_cap_usd": 2555943.55643336,
+        "reserve_usd": 97908.83842391775,
+        "volume_24h_usd": 924254.238303134,
+        "change_h24_pct": -9.36,
+        "change_h6_pct": -3.62,
+        "change_h1_pct": 0.2,
+        "buyers_h1": 101,
+        "buyers_m15": 60,
+        "unique_traders_h1": 120,
+        "holders_count": 2803,
+        "top10_non_lp_pct": 7.0274,
+        "top1_non_lp_pct": 1.043,
+        "gt_score": 82.33766233766234,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 1086.9,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:06:08.010Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:06:08.802Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:06:09.499Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:06:12.058Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:06:12.878Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    },
+    {
+      "id": "dec-2j5SaS7x-1797041177334-11",
+      "decided_at_utc": "2026-12-12T02:06:17.334Z",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "symbol": "CLAUDIA",
+      "name": "Claudia",
+      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "pool_name": "CLAUDIA / SOL",
+      "dex": "pumpswap",
+      "decision": "Buy",
+      "score": 76,
+      "components": [
+        {
+          "name": "Demand (HotCrowd)",
+          "points": 30,
+          "max": 35,
+          "raw": {
+            "buyers_h1": 132,
+            "buyers_m15": 26,
+            "unique_traders_h1": 217,
+            "buys_h1": 251,
+            "sells_h1": 271
+          }
+        },
+        {
+          "name": "Momentum",
+          "points": 6,
+          "max": 25,
+          "raw": {
+            "change_h24_pct": 0.4,
+            "change_h6_pct": 12.5,
+            "change_h1_pct": 1.54
+          }
+        },
+        {
+          "name": "Liquidity health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "reserve_usd": 348283.0798461717,
+            "volume_24h_usd": 1396070.47962634,
+            "turnover_24h": 4.01,
+            "pool_age_hours": 1584.4
+          }
+        },
+        {
+          "name": "Holder / trader health",
+          "points": 20,
+          "max": 20,
+          "raw": {
+            "holders_count": 19228,
+            "top10_non_lp_pct": 18.3,
+            "traders_checked": 5,
+            "traders_profitable": 5
+          }
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "buyersH1": 132,
+        "buyersM15": 26,
+        "reason": "Demand proven: 132 unique buyers in the last hour and 26 in the last 15 minutes (>= 20 each)."
+      },
+      "size_usd": 50,
+      "size_label": "half paper size",
+      "entry_price_usd": 0.01203592244,
+      "drawdown_24h_pct": 13.63,
+      "vetoes": [],
+      "reasons": [
+        "Demand proven: 132 unique buyers in the last hour and 26 in the last 15 minutes (>= 20 each).",
+        "Score 76/100 clears the Buy bar (70).",
+        "Paper size: half paper size ($50).",
+        "24h max drawdown (hourly closes): 13.6%."
+      ],
+      "raw": {
+        "price_usd": 0.01203592244,
+        "fdv_usd": 11388521.0821681,
+        "market_cap_usd": 11388521.0849314,
+        "reserve_usd": 348283.0798461717,
+        "volume_24h_usd": 1396070.47962634,
+        "change_h24_pct": 0.4,
+        "change_h6_pct": 12.5,
+        "change_h1_pct": 1.54,
+        "buyers_h1": 132,
+        "buyers_m15": 26,
+        "unique_traders_h1": 217,
+        "holders_count": 19228,
+        "top10_non_lp_pct": 18.2568,
+        "top1_non_lp_pct": 4.4658,
+        "gt_score": 86.0488961038961,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "pool_age_hours": 1584.4,
+        "candles_hourly": 24
+      },
+      "sources": [
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}",
+          "at": "2026-12-12T02:06:13.803Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/info",
+          "at": "2026-12-12T02:06:14.439Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_holders",
+          "at": "2026-12-12T02:06:15.057Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/tokens/{mint}/top_traders",
+          "at": "2026-12-12T02:06:16.546Z"
+        },
+        {
+          "endpoint": "/onchain/networks/solana/pools/{pool}/ohlcv/hour",
+          "at": "2026-12-12T02:06:17.334Z"
+        }
+      ],
+      "unavailable": [],
+      "outcome": {
+        "status": "open",
+        "latest_price_usd": null,
+        "change_since_entry_pct": null,
+        "max_drawdown_since_entry_pct": null,
+        "last_reprice_at_utc": null
+      }
+    }
+  ]
+}
