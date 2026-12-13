@@ -71,7 +71,7 @@ no paper size.
 $0.00224122, latest $0.00203785 — **−9.07%** since the decision, max
 drawdown 22.44%. The gate kept a losing Buy out of the Buy column.
 
-## 3. jellyjelly — Avoid (veto fires before scoring, then +21.2%)
+## 3. jellyjelly — Avoid (veto fires before scoring, then +22.19%)
 
 Decided 2026-12-10 15:12:55 UTC. Pool jellyjelly / SOL (raydium),
 entry $0.04411556, 24h max drawdown 9.08%.
@@ -90,7 +90,7 @@ The ledger records: "Hard risk veto fired before scoring — momentum is
 irrelevant when these flags are present."
 
 **Step 3 — outcome (re-priced 2026-12-11 01:58:05 UTC).** Latest
-$0.05346965 — **+21.2%** since the decision, max drawdown 3.64%. The
+$0.05346965 — **+22.19%** since the decision, max drawdown 3.64%. The
 veto cost the ledger a winning trade, and the ledger says so in the open.
 That is the point of the ledger: a veto is a risk call, not a prediction,
 and its misses stay visible next to its saves.
@@ -104,4 +104,4 @@ and its misses stay visible next to its saves.
 - Every step names its CoinGecko endpoint, and every decision carries its
   own `sources` list with fetch timestamps in `data/ledger.json`.
 - Outcomes are re-priced forward and kept in the open — including the
-  veto that missed +21.2% and the Buy that is already −29.5% (TWO, day 1).
+  veto that missed +22.19% and the Buy that is already −49.43% (TWO, day 1).

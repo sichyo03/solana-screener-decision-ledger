@@ -219,15 +219,15 @@ data/ledger.json    Append-only ledger (only the outcome block is ever updated)
 data/screen-runs/   Raw per-run snapshots
 screenshots/        PNGs rendered from a real run
 TRACE.md            End-to-end traces: one Buy, one Watch, one Avoid (real ledger data)
-video-script-v2.md  Demo-video script (ledger-first, ~2:25)
+video-script-v2.md  Demo-video script (ledger-first; final video 2:40)
 ```
 
 ## Limitations (honest)
 
-- **Young ledger, small sample.** At the time of writing the ledger holds
-  24 decisions over 2 days. That is an anecdote, not evidence of a
-  strategy — and both day-1 Buys are currently losing (TWO −29.5%,
-  CLAUDIA −7.35%). The claim of this project is **auditability, not
+- **Young ledger, small sample.** At submission the ledger holds
+  48 decisions over 4 days (8 Buy, 20 Watch, 20 Avoid). That is an
+  anecdote, not evidence of a strategy — and the day-1 Buys are losing
+  (TWO −49.43%, CLAUDIA −3.6%). The claim of this project is **auditability, not
   profitability**: every decision is timestamped, re-priced, and kept
   visible whether it won or lost. Worked end-to-end traces for one Buy,
   one Watch and one Avoid: `TRACE.md`.
